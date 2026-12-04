@@ -9,6 +9,12 @@ author_profile: true
 
 ## Conference Papers
 
+**[C24]** *DumboMix: Robust Asynchronous Anonymous Broadcast Made Practical*  
+Wei Tang, Hanwen Feng, Jiliang Li, Yuan Lu,  Qiang Tang
+**USENIX Security 2027** 
+
+
+
 **[C23]** *Continuum: Concretely Efficient Asynchronous Dynamic MPC with Guaranteed Output Delivery*  
 Wenxuan Yu, Minghui Xu, Yuan Lu, Yingzi Gao, Xiuzhen Cheng  
 **NDSS 2027** 
