@@ -9,6 +9,12 @@ author_profile: true
 
 ## Conference Papers
 
+**[C25]** *Threshold E2EE-Authentication for Multi-Party Custody Services*  
+Yuhang Tian, Kunpeng Bai, Kexin Hu, Xiao Lan, Yuguo Liu, Yuan Lu  
+**AsiaCCS 2027** 
+
+
+
 **[C24]** *DumboMix: Robust Asynchronous Anonymous Broadcast Made Practical*  
 Wei Tang, Hanwen Feng, Jiliang Li, Yuan Lu,  Qiang Tang  
 **USENIX Security 2027** 
