@@ -23,7 +23,7 @@ Wenxuan Yu, Minghui Xu, Yuan Lu, Yingzi Gao, Xiuzhen Cheng
 
 **[C23]** *Threshold E2EE-Authentication for Multi-Party Custody Services*  
 Yuhang Tian, Kunpeng Bai, Kexin Hu, Xiao Lan, Yuguo Liu, Yuan Lu  
-AsiaCCS 2027 
+**AsiaCCS 2027** 
 
 
 
