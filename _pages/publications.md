@@ -163,6 +163,12 @@ Yuan Lu, Qiang Tang, Guiling Wang
 ## Journal Papers  
 
 
+**[J17]** *Optimal Multi-Valued Validated Asynchronous Byzantine Agreement and Its Applications*  
+Yuan Lu, Zhenliang Lu, Qiang Tang, Guiling Wang  
+**Journal of the ACM (JACM) 2027**  
+
+
+
 **[J16]** *Single-Round Robust Secret-Shared Shuffling with Application to Deployable Shuffled Differential Privacy*  
 Wei Tang, Yuan Lu, Chao Jin, Jiliang Li, Khin Mi Mi Aung  
 **IEEE TDSC 2026**  
