@@ -10,7 +10,7 @@ locale                   : "en-US"
 title                    : "Homepage of Yuan Lu"
 title_separator          : "-"
 name                     : &name "Yuan Lu"
-description              : &description "Blockchain researcher at Institute of Software Chinese Academy of Sciences"
+description              : &description "Cybersecurity researcher at IAIC"
 url                      : https://yylluu.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "" #yylluu/yylluu.github.io"
@@ -82,7 +82,7 @@ analytics:
 author:
   name             : "Yuan Lu"
   avatar           : "me.jpg"
-  bio              : "Working on blockchain, cryptography, and DApps."
+  bio              : "Working on applied cryptography."
   #location         : "Singapore"
   location         : 
   employer         :
